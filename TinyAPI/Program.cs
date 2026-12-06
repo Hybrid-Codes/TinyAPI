@@ -1,1 +1,4 @@
-﻿Console.WriteLine("Hello, World!");
+﻿
+HttpClient httpClient = new();
+
+var result = await httpClient.
