@@ -1,4 +1,4 @@
-namespace TinyAPI.Models;
+namespace TinyAPI.Models.Takealot;
 
 public sealed class Product
 {
