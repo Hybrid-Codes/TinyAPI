@@ -1,4 +1,4 @@
-namespace TinyAPI.HttpClients.Takealot.Dtos;
+namespace TinyAPI.HttpClients.Takealot.Dtos.Takealot;
 
 internal record TakealotCore()
 {
