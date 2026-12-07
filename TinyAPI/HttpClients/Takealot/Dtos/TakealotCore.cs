@@ -1,6 +1,6 @@
 namespace TinyAPI.HttpClients.Takealot.Dtos;
 
-internal record TakealotCore()
+internal record TakealotCore
 {
     public int Id {get; set;}
 
