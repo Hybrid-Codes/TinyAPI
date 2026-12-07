@@ -1,5 +1,5 @@
 ﻿using TinyAPI.HttpClients.Takealot;
-using TinyAPI.Models.Takealot;
+using TinyAPI.Models;
 
 HttpClient http = new()
 {

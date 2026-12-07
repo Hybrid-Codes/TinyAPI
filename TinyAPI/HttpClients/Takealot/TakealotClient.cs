@@ -1,6 +1,6 @@
 using System.Text.Json;
 using TinyAPI.HttpClients.Takealot.Dtos;
-using TinyAPI.Models.Takealot;
+using TinyAPI.Models;
 
 namespace TinyAPI.HttpClients.Takealot;
 
