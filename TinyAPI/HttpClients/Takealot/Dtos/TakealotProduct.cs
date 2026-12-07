@@ -1,4 +1,4 @@
-namespace TinyAPI.HttpClients.Takealot.Dtos.Takealot;
+namespace TinyAPI.HttpClients.Takealot.Dtos;
 
 internal record TakealotProduct(TakealotCore Core, TakealotBuyboxSummary BuyboxSummary)
 {
