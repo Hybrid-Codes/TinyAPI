@@ -4,5 +4,3 @@ internal record TakealotSearchResponse(TakealotSections Sections)
 {
 
 }
-
-

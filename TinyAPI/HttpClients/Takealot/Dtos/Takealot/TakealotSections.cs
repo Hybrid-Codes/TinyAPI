@@ -4,4 +4,3 @@ internal class TakealotSections(TakealotProductSection Products)
 {
 
 }
-
